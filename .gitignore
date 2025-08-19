@@ -1,0 +1,125 @@
+# Arduino IDE Files
+*.hex
+*.elf
+*.bin
+*.map
+*.lst
+*.o
+*.a
+*.d
+*.tmp
+
+# Arduino IDE temporary files
+**/.#*
+**/sketch_*
+
+# Arduino IDE build directory
+build/
+.build/
+
+# Arduino IDE cache and temp directories
+.arduino15/
+libraries/
+hardware/
+
+# ESP32/Arduino specific
+*.partitions.csv
+partitions.csv
+sdkconfig
+sdkconfig.old
+build/*
+
+# M5Stack/M5Atom specific
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# VS Code with PlatformIO
+.vscode/
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+.vscode/ipch/
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.nfs*
+
+# Project specific
+# SIM card or device specific configuration files
+sim_config.h
+device_config.h
+secrets.h
+
+# Log files
+*.log
+debug_*.txt
+test_results.txt
+communication_log.txt
+
+# Backup files
+*.bak
+*.backup
+*.old
+*_backup.*
+
+# IDE specific files
+*.sublime-project
+*.sublime-workspace
+
+# Documentation build artifacts
+docs/_build/
+site/
+
+# Test artifacts
+test_output/
+*.test
+
+# Temporary files
+tmp/
+temp/
+*.swp
+*.swo
+*~
+
+# Environment files (if any secrets)
+.env
+.env.local
+.env.production
+
+# Version control
+.git/
+.svn/
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Compiled libraries
+*.lib
+*.dll
+*.so
+*.dylib
+
+# Memory analysis
+*.memcheck
+*.valgrind
+
+# Coverage reports
+*.gcov
+*.gcda
+*.gcno
